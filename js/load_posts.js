@@ -8,6 +8,8 @@ const genreIcons = {
   'sql':              '/assets/icons/sql.png',
   'powerbi':          '/assets/icons/powerbi.png',
   'data-science':     '/assets/icons/ml.png',
+  'collaborations':  '/assets/icons/collaborations.svg',
+  'cartography':      '/assets/icons/cartography.svg',
   'techniques':       '/assets/icons/tableau.png',
   'general':          '/assets/icons/tableau.png',
 };
@@ -87,10 +89,10 @@ function renderCard(post, featured) {
         ${getIconHtml(post.genre)}
         <span>${label}</span>
       </div>
-      ${thumb}
       <div class="card__body">
         <h3 class="card__title"><a href="${href}">${post.title}</a></h3>
         <div class="card__date">${formatDate(post.date)}</div>
+        ${thumb}
         <p class="card__excerpt">${post.excerpt}</p>
         <a href="${href}" class="card__link">Read →</a>
       </div>

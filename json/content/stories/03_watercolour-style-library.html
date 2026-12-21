@@ -1,0 +1,108 @@
+<p>Have you ever wanted to give your maps a slightly more handpainted feel? I’ve been exploring how to bring some of the lovely little imperfections of watercolour into QGIS. The result is a collection of reusable styles, textures and example projects, which marks the beginning of my GIS Style Library.</p>
+
+<p>The idea grew out of <a href="/post.html?cat=projects&amp;id=06-the-invisible-reach"><em>The Invisible Reach</em></a>, a collaboration with Oğuzhan Köse that explored the movement of radioactive material following the Fukushima Daiichi accident. I loved experimenting with the relationship between pigment and geography, and I wanted to be able to reuse those techniques on other maps.</p>
+
+<h2>From Watercolour to Geographic Data</h2>
+
+<p>It started with a moodboard. I was fascinated by the way watercolour behaves on paper and the parallels I could draw with how different geographic phenomena behave in the real world. I wanted each artistic technique to tell me something about the nature of the data it represented.</p>
+
+<h3>Overlapping translucent washes | Change over time</h3>
+
+<figure class="fig fig--left" style="--fig-width: 25%">
+  <img src="/assets/media/stories/watercolour/reference-translucent-washes.png" alt="Overlapping translucent pastel colour washes with visible intersections" width="178" height="88" loading="lazy">
+</figure>
+
+<p>Transparent layers of pigment let us see where two shapes overlap and where their boundaries differ. I imagined applying this to the extent of a plume on successive days. Dated outlines help the reader distinguish the different extents, while the washes reveal areas they share. This could work just as well for overlapping flood extents or the spread of a wildfire over successive days.</p>
+
+<h3>Wet on wet | Gradual spatial change</h3>
+
+<figure class="fig fig--left" style="--fig-width: 25%">
+  <img src="/assets/media/stories/watercolour/reference-wet-on-wet.png" alt="Violet pigment diffusing into wet paper with soft edges" width="125" height="112" loading="lazy">
+</figure>
+
+<p>Drop pigment onto wet paper and watch its edges gently dissolve. The soft transitions seemed particularly suited to continuous raster data, where a value might gradually increase or decrease across space. We explored this effect for modelled fallout over the ocean. It could also lend itself to temperature, rainfall or pollution concentration, with the colour classes tied to the actual values of the data.</p>
+
+<h3>Delicate translucent ink lines | Movement and trajectories</h3>
+
+<figure class="fig fig--left" style="--fig-width: 25%">
+  <img src="/assets/media/stories/watercolour/reference-ink-lines.png" alt="Flowing fine blue translucent ink lines" width="181" height="144" loading="lazy">
+</figure>
+
+<p>I loved the way the fine blue lines in this reference flowed together. Thin, translucent linework allows multiple paths to cross and weave while remaining legible. For our map, it inspired the treatment of air trajectories and simulated ocean drift. Imagine using the same approach to map migrating animals or movement through a river network.</p>
+
+<h3>Granulation | Deposition and accumulation</h3>
+
+<figure class="fig fig--left" style="--fig-width: 25%">
+  <img src="/assets/media/stories/watercolour/reference-granulation.png" alt="Purple watercolour pigment forming a granulated texture" width="151" height="94" loading="lazy">
+</figure>
+
+<p>As some watercolour pigments dry, they settle into small clusters, creating variations in colour and grain. I thought this would be a lovely visual parallel for deposited material on land. The technique can add texture to continuous or classified raster data. In our case, the deposition classes convey the measured values, with granulation lending the surface an irregular painted character.</p>
+
+<h3>Ink stippling | Sampled positions</h3>
+
+<figure class="fig fig--left" style="--fig-width: 25%">
+  <img src="/assets/media/stories/watercolour/reference-stippling.png" alt="Red and grey pigment built up from fine individual dots" width="103" height="142" loading="lazy">
+</figure>
+
+<p>Stippling builds an image from individual dots. This was a natural fit for geographically located point data, especially the sampled positions of the simulated ocean parcels. Each small mark represents a position and clusters of marks make it easier to see where those positions gather.</p>
+
+<blockquote>Seeing these five techniques together gave me a much clearer idea of how to design the map. The idea was to let the character of each dataset guide its visual treatment, with a consistent palette and paper texture tying the layers together.</blockquote>
+
+<h2>Putting the Concepts into Practice</h2>
+
+<figure class="fig fig--narrow" style="--fig-width: 75%">
+  <a href="/assets/media/stories/watercolour/pacific-style-study.png"><img src="/assets/media/stories/watercolour/pacific-style-study.png" alt="QGIS watercolour style study of the North Pacific with pastel coastline textures, layered pink and orange washes, fine trajectories and stippling" width="1736" height="1331"></a>
+  <figcaption>A style study exported from QGIS. The coastlines are real. The deposition values and movement paths are synthetic, created to demonstrate the styles. <a href="/assets/media/stories/watercolour/pacific-style-study.png">View the larger map.</a></figcaption>
+</figure>
+
+<p>To turn those ideas into something I could reuse in QGIS, I needed a few digital equivalents of the qualities found in real pigment. Real watercolour rarely dries to a perfectly flat block of colour. Sometimes the paint pools, sometimes the grain of the paper shows through, and sometimes you get those lovely soft, diffused edges.</p>
+
+<div class="fig-row">
+  <figure class="fig">
+    <img src="/assets/media/stories/watercolour/uneven_wash.png" alt="Grayscale procedural texture with uneven areas of pigment coverage" width="512" height="512" loading="lazy">
+    <figcaption>Uneven wash</figcaption>
+  </figure>
+  <figure class="fig">
+    <img src="/assets/media/stories/watercolour/fine_granulation.png" alt="Fine grayscale speckles representing granulated pigment" width="512" height="512" loading="lazy">
+    <figcaption>Fine granulation</figcaption>
+  </figure>
+  <figure class="fig">
+    <img src="/assets/media/stories/watercolour/fine_paper.png" alt="Subtle grayscale paper grain texture" width="512" height="512" loading="lazy">
+    <figcaption>Paper grain</figcaption>
+  </figure>
+</div>
+
+<p>I experimented with generating grayscale textures in Python, with some coding help from ChatGPT. Layer these textures over a colour fill and you can begin to mimic some of the effects of wet pigment on paper. The grayscale textures also give you the freedom to choose your own palette.</p>
+
+<h2>What’s in the library?</h2>
+
+<ul>
+  <li><strong>Basemaps</strong> with textured land and sea, including editable Japan and North Pacific QGIS projects.</li>
+  <li><strong>Wash and paper textures</strong> in PNG format, including smooth and uneven washes, fine and coarse granulation and paper grain.</li>
+  <li><strong>QGIS layer styles</strong> in QML format, with soft and defined polygon washes, ink trajectories, textured outlines, stippling and point markers.</li>
+  <li><strong>An editable example map</strong> with a print layout, synthetic data and the styles already applied, so you can see how the layers work together.</li>
+</ul>
+
+<h2>Try It on Your Own Data</h2>
+
+<p>You could start with a map of rainfall, sea surface temperature, vegetation cover or anything else that varies gradually across an area. If you have polygon data, you can style it straight away. If you’re working with a numerical raster, you can use the Contour Polygons tool in QGIS to turn your chosen value ranges into areas of colour.</p>
+
+<ol>
+  <li>Add your data to QGIS and open the layer’s <strong>Properties → Symbology</strong>.</li>
+  <li>Choose <strong>Style → Load Style</strong> and load a QML file that matches the geometry of your layer.</li>
+  <li>Adjust the colours and any classification rules to suit your data. Change the scale and opacity of the image fills until you’re happy with the texture.</li>
+  <li>Try a little blur if you want a softer wash. Check that the resulting pigment stays within the geographic areas it represents.</li>
+</ol>
+
+<p>💡 You'll need to create your own colour classes, legend and prepare the underlying geographic data. And I always check the map at the intended export size too. A texture that looks lovely on a small inset can sometimes become much too prominent on a larger map.</p>
+
+<h2>Make It Yours</h2>
+
+<p>Curious how a different palette would look, or how much grain you can get away with? Go ahead and experiment! The original library materials are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> so you can reuse and adapt them with credit to OutlierAud, a link to the source and licence, and an indication of any changes. Third-party materials retain their own terms.</p>
+
+<blockquote>Ready to give it a go? You'll find the complete collection, editable QGIS projects and step-by-step instructions in the <a href="https://github.com/OutlierAud/GIS-Style-Library/tree/main/watercolour" target="_blank" rel="noopener">Watercolour Style Library on GitHub</a>.
+</blockquote>
+<p><a href="https://github.com/OutlierAud/GIS-Style-Library/archive/refs/heads/main.zip">Download the library (ZIP)</a> &nbsp;· &nbsp;<a href="https://github.com/OutlierAud/GIS-Style-Library/blob/main/watercolour/README.md" target="_blank" rel="noopener">Read the full QGIS walkthrough</a></p>
+
+
+<p>I hope these styles give you a few ideas for your own maps. Happy mapping!</p>

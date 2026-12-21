@@ -6,7 +6,7 @@
 
 .article.post { margin-inline-start: 0; }
 
-.post .prose { font-size: 1rem; }
+.post .prose { font-size: 0.875rem; }
 
 /* Wide content shares the reading column's left edge and expands toward the right. */
 .post .fig--wide {
@@ -46,7 +46,7 @@
 
 .post .footnote {
   font-family: var(--font-ui);
-  font-size: 0.9rem;
+  font-size: 0.6875rem;
   line-height: 1.55;
   color: var(--ink-soft);
 }
