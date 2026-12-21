@@ -6,7 +6,7 @@
 
 .article.post { margin-inline-start: 0; }
 
-.post .prose { font-size: 0.875rem; }
+.post .prose { font-size: 0.9375rem; }
 
 /* Wide content shares the reading column's left edge and expands toward the right. */
 .post .fig--wide {

@@ -1,52 +1,52 @@
 <p>Have you ever wanted to give your maps a slightly more handpainted feel? I’ve been exploring how to bring some of the lovely little imperfections of watercolour into QGIS. The result is a collection of reusable styles, textures and example projects, which marks the beginning of my GIS Style Library.</p>
 
-<p>The idea grew out of <a href="/post.html?cat=projects&amp;id=06-the-invisible-reach"><em>The Invisible Reach</em></a>, a collaboration with Oğuzhan Köse that explored the movement of radioactive material following the Fukushima Daiichi accident. I loved experimenting with the relationship between pigment and geography, and I wanted to be able to reuse those techniques on other maps.</p>
+<p>The idea grew out of <a href="/post.html?cat=projects&amp;id=06-the-invisible-reach"><em>The Invisible Reach</em></a>, a collaboration with <a href="https://oguzhankose.com/">Oğuzhan Köse</a>  that explored the movement of radioactive material following the Fukushima Daiichi accident. I loved experimenting with the relationship between pigment and geography, and I wanted to be able to reuse those techniques on other maps.</p>
 
 <h2>From Watercolour to Geographic Data</h2>
 
 <p>It started with a moodboard. I was fascinated by the way watercolour behaves on paper and the parallels I could draw with how different geographic phenomena behave in the real world. I wanted each artistic technique to tell me something about the nature of the data it represented.</p>
 
-<h3>Overlapping translucent washes | Change over time</h3>
+<h4>Overlapping translucent washes | Change over time</h4>
 
 <figure class="fig fig--left" style="--fig-width: 25%">
-  <img src="/assets/media/stories/watercolour/reference-translucent-washes.png" alt="Overlapping translucent pastel colour washes with visible intersections" width="178" height="88" loading="lazy">
+  <img style="padding: 0 5px 5px;" src="/assets/media/stories/watercolour/reference-translucent-washes.png" alt="Overlapping translucent pastel colour washes with visible intersections" width="178" height="88" loading="lazy">
 </figure>
 
 <p>Transparent layers of pigment let us see where two shapes overlap and where their boundaries differ. I imagined applying this to the extent of a plume on successive days. Dated outlines help the reader distinguish the different extents, while the washes reveal areas they share. This could work just as well for overlapping flood extents or the spread of a wildfire over successive days.</p>
 
-<h3>Wet on wet | Gradual spatial change</h3>
+<h4>Wet on wet | Gradual spatial change</h4>
 
 <figure class="fig fig--left" style="--fig-width: 25%">
-  <img src="/assets/media/stories/watercolour/reference-wet-on-wet.png" alt="Violet pigment diffusing into wet paper with soft edges" width="125" height="112" loading="lazy">
+  <img style="padding: 0 5px 5px;" src="/assets/media/stories/watercolour/reference-wet-on-wet.png" alt="Violet pigment diffusing into wet paper with soft edges" width="125" height="112" loading="lazy">
 </figure>
 
 <p>Drop pigment onto wet paper and watch its edges gently dissolve. The soft transitions seemed particularly suited to continuous raster data, where a value might gradually increase or decrease across space. We explored this effect for modelled fallout over the ocean. It could also lend itself to temperature, rainfall or pollution concentration, with the colour classes tied to the actual values of the data.</p>
 
-<h3>Delicate translucent ink lines | Movement and trajectories</h3>
+<h4>Delicate translucent ink lines | Movement and trajectories</h4>
 
 <figure class="fig fig--left" style="--fig-width: 25%">
-  <img src="/assets/media/stories/watercolour/reference-ink-lines.png" alt="Flowing fine blue translucent ink lines" width="181" height="144" loading="lazy">
+  <img style="padding: 0 5px 5px;" src="/assets/media/stories/watercolour/reference-ink-lines.png" alt="Flowing fine blue translucent ink lines" width="181" height="144" loading="lazy">
 </figure>
 
 <p>I loved the way the fine blue lines in this reference flowed together. Thin, translucent linework allows multiple paths to cross and weave while remaining legible. For our map, it inspired the treatment of air trajectories and simulated ocean drift. Imagine using the same approach to map migrating animals or movement through a river network.</p>
 
-<h3>Granulation | Deposition and accumulation</h3>
+<h4>Granulation | Deposition and accumulation</h4>
 
 <figure class="fig fig--left" style="--fig-width: 25%">
-  <img src="/assets/media/stories/watercolour/reference-granulation.png" alt="Purple watercolour pigment forming a granulated texture" width="151" height="94" loading="lazy">
+  <img style="padding: 0 5px 5px;" src="/assets/media/stories/watercolour/reference-granulation.png" alt="Purple watercolour pigment forming a granulated texture" width="151" height="94" loading="lazy">
 </figure>
 
 <p>As some watercolour pigments dry, they settle into small clusters, creating variations in colour and grain. I thought this would be a lovely visual parallel for deposited material on land. The technique can add texture to continuous or classified raster data. In our case, the deposition classes convey the measured values, with granulation lending the surface an irregular painted character.</p>
 
-<h3>Ink stippling | Sampled positions</h3>
+<h4>Ink stippling | Sampled positions</h4>
 
 <figure class="fig fig--left" style="--fig-width: 25%">
-  <img src="/assets/media/stories/watercolour/reference-stippling.png" alt="Red and grey pigment built up from fine individual dots" width="103" height="142" loading="lazy">
+  <img style="padding: 0 5px 5px;" src="/assets/media/stories/watercolour/reference-stippling.png" alt="Red and grey pigment built up from fine individual dots" width="103" height="71" loading="lazy">
 </figure>
 
 <p>Stippling builds an image from individual dots. This was a natural fit for geographically located point data, especially the sampled positions of the simulated ocean parcels. Each small mark represents a position and clusters of marks make it easier to see where those positions gather.</p>
 
-<blockquote>Seeing these five techniques together gave me a much clearer idea of how to design the map. The idea was to let the character of each dataset guide its visual treatment, with a consistent palette and paper texture tying the layers together.</blockquote>
+<br><blockquote>Seeing these five techniques together gave me a much clearer idea of how to design the map. The idea was to let the character of each dataset guide its visual treatment, with a consistent palette and paper texture tying the layers together.</blockquote>
 
 <h2>Putting the Concepts into Practice</h2>
 
