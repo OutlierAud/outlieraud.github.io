@@ -211,9 +211,15 @@
 }
 
 .card--featured .card__thumb[href="/post.html?cat=projects&id=06-the-invisible-reach"] img,
-.card--featured .card__thumb[href="/post.html?cat=stories&id=03_watercolour-style-library"] img {
+.card--featured .card__thumb[href="/post.html?cat=stories&id=03_watercolour-style-library"] img,
+.card--featured .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] img {
   aspect-ratio: auto;
   object-fit: contain;
+}
+
+/* The Christmas artwork contains text at its top and bottom edges. */
+.card--featured:hover .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] img {
+  transform: none;
 }
 
 
