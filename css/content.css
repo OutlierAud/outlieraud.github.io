@@ -167,13 +167,13 @@
                                            side by side
 
    Tune a single figure's width inline:  style="--fig-width: 30%"
-   Selectors that style the <img> are zero-specificity (:where) so
+   Selectors that style images and videos are zero-specificity (:where) so
    any class you add can override them.
    ============================================================ */
 
 .fig { margin: var(--space-sm) 0 var(--space-lg); }
 
-:where(.fig img) { display: block; width: 100%; }
+:where(.fig img, .fig video) { display: block; width: 100%; height: auto; }
 
 .fig figcaption {
   font: 400 0.82rem / 1.5 var(--font-ui);

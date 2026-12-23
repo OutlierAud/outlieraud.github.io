@@ -2,12 +2,24 @@
   "posts": [
     {
       "cat": "stories",
+      "id": "04_a-christmas-story",
+      "title": "A Christmas Story",
+      "date": "2026-12-23",
+      "excerpt": "Did you know Christmas Day begins on Christmas Island? Follow Santa as he chases midnight around the world, discovering the curious 25-hour gap between the first and last places to welcome Christmas.",
+      "genre": "cartography",
+      "featured": true,
+      "subhead": "Santa’s Night of Wonders",
+      "viz": "/assets/media/stories/chasing-midnight/christmas2026_thumb.jpg"
+    },
+
+    {
+      "cat": "stories",
       "id": "03_watercolour-style-library",
       "title": "Watercolour Style Library",
       "date": "2026-12-21",
       "excerpt": "A little pigment, a little paper grain and a whole lot of QGIS. Explore reusable textures and editable cartographic styles for giving your own maps a watercolour feel.",
       "genre": "cartography",
-      "featured": true,
+      "featured": false,
       "subhead": "A little watercolour magic in QGIS",
       "viz": "/assets/media/stories/watercolour/pacific-style-study.png"
     },
