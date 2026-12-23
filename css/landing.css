@@ -215,6 +215,13 @@
 .card--featured .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] img {
   aspect-ratio: auto;
   object-fit: contain;
+  height: auto;
+  display: block;
+}
+
+/* Keep the Christmas featured artwork compact without cropping it. */
+.card--featured .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] {
+  width: 70%;
 }
 
 /* The Christmas artwork contains text at its top and bottom edges. */
@@ -249,4 +256,10 @@
 @media (max-width: 860px) {
   .category-boxes { gap: var(--space-lg) var(--space-md); }
   .card--featured .card__thumb { margin-bottom: var(--space-sm); }
+}
+
+@media (max-width: 640px) {
+  .card--featured .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] {
+    width: 100%;
+  }
 }
