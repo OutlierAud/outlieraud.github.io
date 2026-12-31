@@ -1,0 +1,57 @@
+<p>How would the world look if we brought <a href="https://en.wikipedia.org/wiki/Yayoi_Kusama" target="_blank">Yayoi Kusama</a>’s signature use of pattern and repetition into cartography? I made Continuum, an opensource GIS style library anyone can reuse, to explore how repetition can turn recognisable terrain into abstraction. As the dots and ribbons accumulate, the landscape becomes an intricate artwork, all the while staying true to the underlying geographical information.</p>
+
+<p><a href="/post.html?cat=stories&amp;id=05_continuum#getstarted"><strong>Jump to the Continuum Style Library resource links</strong></a></p>
+
+<blockquote cite="https://www.guggenheim-bilbao.eus/en/exhibition/biocosmic">
+  <p>“Our earth is only one polka dot among a million stars in the cosmos. Polka dots are a way to infinity. When we obliterate nature and our bodies with polka dots, we become part of the unity of our environment.”</p>
+  <p><cite>Yayoi Kusama</cite> · <a href="https://www.guggenheim-bilbao.eus/en/exhibition/biocosmic" target="_blank">Guggenheim Museum Bilbao</a></p>
+</blockquote>
+
+<p>Jorge Luis Borges imagined a different kind of excess. In his story, the cartographers make a <a href="https://en.wikipedia.org/wiki/On_Exactitude_in_Science">Borgesian map</a> as large as the land it depicts. I found it hard to picture a terrain map so dense with detail that I’d notice the patterns before the landscape, so I created Continuum to see what that might look like.</p>
+
+<p>These maps really started materialising with the Borgesian map prompt in the <a href="/post.html?cat=stories&amp;id=02_30-day-map-challenge-2026#borgesian-map">30 Day Map Challenge</a>. Just as Borges takes geographic detail to its limit, I wanted to explore what that much detail might feel like to a reader. My objective, though, is to create a visually striking map where viewers can still read the terrain in the dots, ribbons and colours, even when the patterns are the first thing you notice.</p>
+
+<h2>Kusama's Influence</h2>
+<p>The way the dots change in size and density, the way the orange lines in the third artwork thicken and taper as they wind between fields of dots, and the irregular mesh behind the pumpkin that seems to stretch to infinity. The patterns were simple yet they could convey intricate details. These characteristics became the starting points for the elevation dots, the contour ribbons and the exterior mesh.</p>
+
+<figure class="fig fig--small">
+  <img src="/assets/media/stories/continuum/moodboard.jpg" alt="A dotted gold-and-black portrait, a yellow pumpkin against an irregular mesh, orange lines winding through coloured dots, and red dots of varying sizes on white." width="1880" height="482" loading="lazy">
+  <figcaption>
+    From left, Yayoi Kusama’s <a href="https://www.sothebys.com/en/articles/yayoi-kusamas-self-portraits-a-window-into-the-artist" target="_blank"><em>Portrait</em></a> (2015) and <a href="https://www.crockerart.org/art/detail/pumpkin-yayoi-kusama-2019-68" target="_blank"><em>Pumpkin</em></a> (1997), followed by <em><a href="https://www.otafinearts.com/artists/72-" target="_blank"> My Eternal Soul (わが永遠の魂) series (2021)</a></em>, my reference for the contour ribbons. Images from Sotheby’s, Crocker Art Museum (gift of Emily Leff and James L. Davis III), and Ota Fine Arts. Artwork © Yayoi Kusama. At right, Kusama’s <a href="https://yayoikusamamuseum.jp/assets/images/learn/kids_guide_vol.2_en.pdf#page=4" target="_blank"><em>Praying for World Peace in the Sunlight</em></a> (2016) is my reference for variations in dot size.
+  </figcaption>
+</figure>
+
+<p><blockquote>At what point does a map cease to communicate geography and become art?</blockquote></p>
+
+<h2>Design Principles & Objectives for Continuum</h2>
+<p>The aim was not to create a literal representation of any particular Kusama artwork. In fact, the resulting map doesn't need to resemble any particular artwork. It should have its own visual identity, derived from the geography.</p>
+<ul>
+  <li><strong>Data driven composition:</strong> Let geographical characteristics determine pattern distribution, density and gradation.</li>
+  <li><strong>Artistic interpretation:</strong> Use repetition, organic forms, contrasting colours and patterns as expressive tools.</li>
+  <li><strong>Analytical integrity:</strong> Stay true to the data when selecting the spatial scale according to the intended analysis, rather than solely for aesthetic reasons.</li>
+  <li><strong>Reusability:</strong> Develop a visual language that can be adapted and applied to entirely different landscapes.</li>
+</ul>
+
+<h2>Two Views of Aso Caldera</h2>
+<p>In both Aso Caldera maps, dot size shows elevation, ribbons trace the contours, and colour marks rugged terrain. The challenge was to let detail build without overwhelming the viewer. I experimented with two variations to see how the same styles could serve two goals, drawing the eye into the caldera and showing how it sits within the surrounding terrain.</p>
+
+<figure class="fig fig--wide">
+  <img src="/assets/media/stories/continuum/aso-caldera.jpg" alt="Two Aso Caldera posters side by side. The first frames the basin with pink mesh. The second shows the basin and surrounding slopes in dots and contour ribbons." width="1674" height="1176">
+  <figcaption>Two ways to map Aso Caldera with the Continuum style library.</figcaption>
+</figure>
+
+<p><strong>Version 1</strong> highlights the caldera with a decorative pink infinity mesh on a nearly black background, drawing the eye toward the basin. Inside the rim, elevation dots and contour ribbons drawn at 200 m intervals trace the terrain. Pale peach dots sit on a plum basin fill, while pink dots on dark teal mark rugged terrain.</p>
+
+<p><strong>Version 2</strong> takes a wider view of the caldera and its surrounding slopes. Elevation dots extend beyond the rim, with contour ribbons drawn at 100 m intervals on the outer slopes and 200 m intervals inside the rim. Yellow and ochre dots, together with a contrasting fill, mark rugged terrain on both sides of the rim.</p>
+
+<h2>Checking the maps against the terrain</h2>
+<p>I checked the elevation, size and ruggedness colour of all 24,751 dots against the terrain data and styling rules. I also checked that the Version 2 fills cover the areas where ruggedness is 20 m or higher. Both checks passed. The rim is approximate. I traced it from the 100 m elevation model, smoothed it and closed it at the western outlet for the composition.</p>
+
+<h2 id="getstarted">Get Started!</h2>
+<p>Feel free to try the styles on your own terrain.</p>
+<ul>
+  <li><strong><a href="https://github.com/OutlierAud/GIS-Style-Library-Downloads/releases/download/v1.0.0/Continuum.zip">Download Continuum (ZIP, 90 MB)</a></strong></li>
+  <li><a href="https://github.com/OutlierAud/GIS-Style-Library/tree/main/continuum" target="_blank"><strong>Explore Continuum on GitHub</strong></a> for the QGIS styles, presets and mapping guides.</li>
+  <li>Check out my <a href="https://github.com/OutlierAud/GIS-Style-Library" target="_blank" ><strong>GIS Style Library on GitHub</strong></a>. I'm slowly building a collection of other styles too.</li>
+</ul>
+<p>P.S. Do let me know if you make something interesting with it because I’d love to see your creations!</p>

@@ -2,12 +2,24 @@
   "posts": [
     {
       "cat": "stories",
+      "id": "05_continuum",
+      "title": "Continuum: A Kusama-Inspired GIS Style Library",
+      "date": "2026-12-31",
+      "excerpt": "In Yayoi Kusama’s words, “When we obliterate nature and our bodies with polka dots, we become part of the unity of our environment.” I brought her vision of a continuous world into a GIS style library for pattern-based cartography, alongside Jorge Luis Borges’s idea of a map as detailed as the territory it depicts. When does the map become art, and when do we get lost in its patterns?",
+      "genre": "cartography",
+      "featured": true,
+      "subhead": "Mapping Aso Caldera in dots and ribbons",
+      "viz": "/assets/media/stories/continuum/aso-caldera.jpg"
+    },
+
+    {
+      "cat": "stories",
       "id": "04_a-christmas-story",
       "title": "A Christmas Story",
       "date": "2026-12-23",
       "excerpt": "Did you know Christmas Day begins on Christmas Island? Follow Santa as he chases midnight around the world, discovering the curious 25-hour gap between the first and last places to welcome Christmas.",
       "genre": "cartography",
-      "featured": true,
+      "featured": false,
       "subhead": "Santa’s Night of Wonders",
       "viz": "/assets/media/stories/chasing-midnight/christmas2026_thumb.jpg"
     },
