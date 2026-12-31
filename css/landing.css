@@ -206,14 +206,12 @@
 
 /* Keep the featured map previews compact and preserve their proportions. */
 .card--featured .card__thumb[href="/post.html?cat=projects&id=06-the-invisible-reach"],
-.card--featured .card__thumb[href="/post.html?cat=stories&id=03_watercolour-style-library"],
-.card--featured .card__thumb[href="/post.html?cat=stories&id=05_continuum"] {
+.card--featured .card__thumb[href="/post.html?cat=stories&id=03_watercolour-style-library"] {
   max-width: 34rem;
 }
 
 .card--featured .card__thumb[href="/post.html?cat=projects&id=06-the-invisible-reach"] img,
 .card--featured .card__thumb[href="/post.html?cat=stories&id=03_watercolour-style-library"] img,
-.card--featured .card__thumb[href="/post.html?cat=stories&id=05_continuum"] img,
 .card--featured .card__thumb[href="/post.html?cat=stories&id=04_a-christmas-story"] img {
   aspect-ratio: auto;
   object-fit: contain;
