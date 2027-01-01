@@ -2,12 +2,21 @@
   "posts": [
     {
       "cat": "musings",
+      "id": "ghostedcreativity",
+      "title": "Ghosted: Where Does Creativity Go When Analysis Takes Over?",
+      "date": "2027-01-01",
+      "excerpt": "What better time than the first day of the new year to reflect back on 2026 and think about what I want to do differently in 2027. There's been a pattern I've noticed in myself when working on data projects, and I want to write it down before I forget, because I think it's more important than it first looks.",
+      "genre": "general",
+      "featured": true
+    },
+    {
+      "cat": "musings",
       "id": "whatsize",
       "title": "Size Matters: When Bigger Isn't Necessarily Better",
       "date": "2026-10-13",
       "excerpt": "How do I find the right sample size for my project? This led me down a rabbit hole of questions about statistical power, meaningful differences, and data quality. I soon realised that the answer isn't as straightforward as I thought it'd be.",
       "genre": "statistics",
-      "featured": true
+      "featured": false
     },
     {
       "cat": "musings",
